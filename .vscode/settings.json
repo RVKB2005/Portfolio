@@ -1,2 +1,12 @@
 {
+  "files.exclude": {
+    "**/.git": true
+  },
+  "search.exclude": {
+    "**/node_modules": true,
+    "**/bower_components": true,
+    "**/*.code-search": true
+  },
+  "liveServer.settings.root": "/frontend-ui/www.admdesign.com.sg",
+  "liveServer.settings.port": 5500
 }
