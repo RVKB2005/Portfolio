@@ -1,0 +1,34 @@
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const paths = document.querySelectorAll("svg [hover-hero-trigger]");
+      const images = document.querySelectorAll(".home-new-3d");
+
+      function hideAll() {
+        images.forEach(img => img.classList.remove("active"));
+      }
+
+      // Hover in
+      paths.forEach(path => {
+        path.addEventListener("mouseenter", () => {
+          const key = path.getAttribute("hover-hero-trigger");
+
+          hideAll();
+
+          const target = document.querySelector(`.home-new-3d[image-hero="${key}"]`);
+          if (target) target.classList.add("active");
+        });
+
+        // ➜ Hover out per path
+        path.addEventListener("mouseleave", () => {
+          hideAll();
+        });
+      });
+
+      // Masih boleh pakai reset seluruh SVG (opsional)
+      const svg = document.querySelector("svg");
+      svg.addEventListener("mouseleave", hideAll);
+    });
+  </script>
+</body>
+
+</html<>

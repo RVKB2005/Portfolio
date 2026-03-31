@@ -1,0 +1,35 @@
+﻿849: .mobile-three-cricle {
+855: .mobile-three-cricle .swiper {
+859: .mobile-three-cricle::before,
+860: .mobile-three-cricle::after {
+871: .mobile-three-cricle::before {
+878: .mobile-three-cricle::after {
+885: /*.strategy-circle.c1, .strategy-circle.c2, .strategy-circle.c3{
+898: #skip-button-circle {
+905: #skip-button-circle.show {
+2446: <div data-w-id="b3f8fef3-e717-afb8-6c65-a644c56fcc7f" class="strategy-container">
+2447: <div data-w-id="487dec34-9760-df7b-b68d-2bb73b904e39" class="strategy-circle c1"><img
+2450: <div class="stra-title">B.Tech<br>CSBS</div>
+2454: <div data-w-id="caaf14d2-61de-09a2-efe6-9fb5a36eee0c" class="strategy-circle c2"><img
+2457: <div class="stra-title">AISSCE<br>Maths-CS</div>
+2461: <div data-w-id="5306eab6-ba48-c122-b592-1fa5038053e9" class="strategy-circle c3"><img
+2464: <div class="stra-title">Certificates<br>& Awards</div>
+2469: <div class="mobile-three-cricle">
+2473: <div data-w-id="d360f780-9a6d-e9e9-d285-a8d144dc7220" class="strategy-circle c1"><img
+2476: <div class="stra-title">B.Tech<br>CSBS</div>
+2482: <div data-w-id="72390665-8ba1-39bb-139f-cc0ead5c5544" class="strategy-circle c2"><img
+2485: <div class="stra-title">AISSCE<br>Maths-CS</div>
+2491: <div data-w-id="ac89da25-5e5b-1246-3382-a703fe9b35ed" class="strategy-circle c3"><img
+2494: <div class="stra-title">Certificates<br>& Awards</div>
+2872: <div class="stra-title heading-testi exclude-trans">WebChain</div>
+2891: <div class="stra-title heading-testi exclude-trans">Jera Global Markets</div>
+2911: <div class="stra-title heading-testi exclude-trans">Dyson Singapore</div>
+2930: <div class="stra-title heading-testi exclude-trans">Ucommune, OUE Downtown 2</div>
+2949: <div class="stra-title heading-testi exclude-trans">Savills Singapore</div>
+2967: <div class="stra-title heading-testi exclude-trans">HDIMS</div>
+2986: <div class="stra-title heading-testi exclude-trans">Hilti Asia Pacific</div>
+3003: <div class="stra-title heading-testi exclude-trans">Ucommune (Bugis Junction)</div>
+3022: <div class="stra-title heading-testi exclude-trans">Xuan Sport</div>
+3041: <div class="stra-title heading-testi exclude-trans">Shun Tak </div>
+4875: <div id="skip-button-circle" class="skip-section-button-new"><a href="#skip-circle"
+5638: { sectionSelector: ".section-4", buttonSelector: "#skip-button-circle" }

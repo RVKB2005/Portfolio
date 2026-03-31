@@ -1,0 +1,64 @@
+=== rell-scroll-s2 section ===
+iv class="rell-scroll-s2"><div id="about" data-w-id="bb1fc141-5274-a90a-9feb-94f4d6f96197" class="tg-card-1"></div><div id="our-values" data-w-id="bb1fc141-5274-a90a-9feb-94f4d6f96198" class="tg-card-1"></div><div id="our-team" data-w-id="bb1fc141-5274-a90a-9feb-94f4d6f96199" class="tg-card-2"></div><div id="founders" data-w-id="bb1fc141-5274-a90a-9feb-94f4d6f9619a" class="tg-card-3"></div></div></div><div data-w-id="740b4779-8d95-53c8-a13c-ed2531866edf" class="section-3"><div class="gradient-line-s3"></div><div class="inner-section-3 desk"><div style="opacity:0" class="section-3-title"><div class="sub-
+
+=== scroll-rell-black at position 86990 ===
+div class="gradient-img-s2"></div></div></div><div class="inner-section-s2-black right"><div class="scroll-rell-black"><div class="scroll-card-item-v2 _1"><div class="accent-text-v2">our Values</div><div class="values-wrapper-v2"><div data-w-id="660a70d2-6b73-7416-9abd-24b96351a79d" class="values-card-v2 _1"><div class="title-card-values-v2"><div class="values-card-title-v2">Languages</div><div class="description-text-v2">Proficient in<br>English, Tamil, and Hindi</div></div><div class="values-number-v2">01<br></div></div><div data-w-id="660a70d2-6b73-7416-9abd-24b96351a7a8" class="values-card-v2 _2"><div class="title-card-values-v2"><div class="values-card-title-v2">Core Tech</div><div class="description-text-v2 value-card">C, Java, Python,<br>MySQL, HTML, CSS</div></div><div class="values-number-v2">02<br></div></div><div data-w-id="660a70d2-6b73-7416-9abd-24b96351a7b3" class="values-card-v2 _3"><div class="title-card-values-v2"><div class="values-card-title-v2">Web & App</div><div class="description-text-v2">React, Flutter, JavaScript</div></div><div class="values-number-v2">03<br></div></div><div data-w-id="660a70d2-6b73-7416-9abd-24b96351a7bc" class="values-card-v2 _4"><div class="title-card-values-v2"><div class="values-card-title-v2">Blockchain</div><div class="description-text-v2">Web3, Solidity, Smart Contracts</div></div><div class="values-number-v2">04<br></div></div></div><img loading="lazy" src="../cdn.prod.website-files.com/68b69beea89e06e32c20e76e/68b69beea89e06e32c20e7c3_point-icon.svg" alt="" class="img-point-black-v2"></div><div class="scroll-card-item-v2 _2"><img src="../cdn.prod.website-files.com/68f8983186a14adafbf05ee2/690317e8e7c0cb8d0563563e_Our%20Team.svg" loading="lazy" data-w-id="8dc17493-a057-d132-c96c-9c121ed3d086" id="dba-title" alt="" class="dba-title"><img src="../cdn.prod.website-files.com/68f8983186a14adafbf05ee2/690318fbcf44d4eccda34154_Our%20Team_TH.svg" loading="lazy" id="dba-title-th" alt="" class="dba-title th"><img src="../cdn.prod.website-files.com/68f8983186a14adafbf05ee2/69031869b7de789538454da6_Our%20Team_VN.svg" loading
+
+=== meta-about-s2-black at position 30334 ===
+ xor;
+  mask-composite: exclude;
+  z-index: 5;
+}
+
+/* META SCROLL S2*/
+/* Default inactive state */
+.meta-about-s2-black {
+  opacity: 1;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.meta-about-s2-black .background-tabs-abt {
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.meta-about-s2-black .meta-about-black {
+  transition: color 0.4s ease-in-out, font-weight 0.4s ease-in-out;
+}
+
+/* Active state */
+.meta-about-s2-black.active {
+  opacity: 1;
+}
+
+.meta-about-s2-black.active .background-tabs-abt {
+  opacity: 1;
+}
+
+.meta-about-s2-black.active {
+  color: #FF8400 !important;
+}
+
+.meta-about-s2-black:hover {
+  color: #FF8400 !important;
+}
+
+.background-tabs-abt {
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 39%; 
+  transition: left 0.3s ease;
+}
+/* END META SCROLL S2*/
+
+.latest-project-image.second,
+.screen-3d-building.second {
+	opacity: 0;
+  transform: scale(1);
+  transition: transform 
+
+tg-card at 100599: 90a-9feb-94f4d6f96197" class="tg-card-1"></div><div id="our-values"
+tg-card at 100693: 90a-9feb-94f4d6f96198" class="tg-card-1"></div><div id="our-team" d
+tg-card at 100785: 90a-9feb-94f4d6f96199" class="tg-card-2"></div><div id="founders" d
+tg-card at 100877: 90a-9feb-94f4d6f9619a" class="tg-card-3"></div></div></div><div dat

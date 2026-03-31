@@ -1,0 +1,19 @@
+[scroll-card-item-v2 _1] at 89588: scroll-card-item-v2 _1">
+<div class="accent-text-v2">Technical Skills</div>
+<div class="skills-grid">
+<div class="skill-
+
+[scroll-card-item-v2 _2] at 90652: scroll-card-item-v2 _2"><div class="accent-text-v2">our Values</div><div class="values-wrapper-v2"><div data-w-id="660a7
+
+[scroll-card-item-v2 _3] at 92101: scroll-card-item-v2 _3">
+<div class="accent-text-v2">Education</div>
+<div class="timeline">
+<div class="timeline-item">
+
+
+[scroll-card-item-v2 _4] at 93043: scroll-card-item-v2 _4">
+<div class="accent-text-v2">Experience</div>
+<div class="experience-grid">
+<div class="experien
+
+ACCENT TEXTS: [('2', 'our Values'), ('1', 'Summary'), ('2', 'our Values')]

@@ -1,0 +1,20 @@
+[meta-about-black">Summary] at 85495:
+4adafbf05f4f_Polygon%202.svg" loading="lazy" alt="" class="img-icon-black"><div id="meta-ab" class="meta-about-black">Summary</div></a><a id="meta-our-values" href="#our-values" class="meta-about-s2-black _2 w-inline-block"><img src="../cdn.prod.website-files.com/68f8983186a14adafbf05ee2/68f8983186a14adafbf05f4f_Polygon%202.svg" loading="lazy" alt="" class="img-icon-black"><div class="meta-about-b
+
+[meta-about-black">Technical] at 85783:
+/68f8983186a14adafbf05f4f_Polygon%202.svg" loading="lazy" alt="" class="img-icon-black"><div class="meta-about-black">Technical Skills</div></a><a id="meta-our-team" href="#our-team" class="meta-about-s2-black _3 w-inline-block"><img src="../cdn.prod.website-files.com/68f8983186a14adafbf05ee2/68f8983186a14adafbf05f4f_Polygon%202.svg" loading="lazy" alt="" class="img-icon-black"><div class="meta-ab
+
+[meta-about-black is-inline] at -1:
+
+
+[meta-about-black small] at 86362:
+/68f8983186a14adafbf05f4f_Polygon%202.svg" loading="lazy" alt="" class="img-icon-black"><div class="meta-about-black small">Contact</div></a></div><div class="img-wrap-black"><img src="../cdn.prod.website-files.com/68f8983186a14adafbf05ee2/68f8983186a14adafbf060f3_about-s2-3.webp" loading="lazy" id="img-about-us" alt="" class="img-about-black _1"><img src="../cdn.prod.website-files.com/68f8983186a
+
+[scroll-card-item-v2 _1] at 87267
+[scroll-card-item-v2 _2] at 88240
+[scroll-card-item-v2 _3] at 89689
+[scroll-card-item-v2 _4] at 91374
+MOB [scroll-mob-card _1] at -1
+MOB [scroll-mob-card _2] at -1
+MOB [scroll-mob-card _3] at -1
+MOB [scroll-mob-card _4] at -1
